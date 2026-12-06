@@ -156,3 +156,15 @@ Nhóm đã hoàn thành các hạng mục trong kế hoạch phát triển và h
 - **Zero PII/PHI:** Dữ liệu khởi tạo dùng để minh họa và kiểm thử là dữ liệu mẫu. Khi trình diễn, không sử dụng hoặc công khai thông tin cá nhân thật; không đưa dữ liệu nhạy cảm vào repository.
 - **Công cụ AI đã sử dụng:** ChatGPT được dùng để hỗ trợ giải thích kỹ thuật, gợi ý và rà soát nội dung tài liệu, hỗ trợ phân tích lỗi và đề xuất cách cải thiện mã nguồn. Nhóm trực tiếp kiểm tra, chỉnh sửa và chịu trách nhiệm với mã nguồn cũng như sản phẩm bàn giao.
 - **Dữ liệu lớn (>10MB):** Không sử dụng bộ dữ liệu lớn bên ngoài; dữ liệu minh họa được khởi tạo trực tiếp từ ứng dụng.
+
+
+## 7. Tài liệu báo cáo và thuyết trình
+
+Nội dung báo cáo và slide đã được đưa vào trực tiếp thư mục nộp bài để tiện xem, tìm kiếm và theo dõi phiên bản:
+
+- **Báo cáo:** [report/BAO_CAO_NOI_DUNG.md](report/BAO_CAO_NOI_DUNG.md)
+- **Nội dung thuyết trình:** [slides/NOI_DUNG_THUYET_TRINH.md](slides/NOI_DUNG_THUYET_TRINH.md)
+- **Tài liệu phân tích và thiết kế:** xem các tệp trong thư mục [report/](report/)
+- **Dàn ý slide:** [slides/OUTLINE.md](slides/OUTLINE.md)
+
+Hai tệp Markdown là bản nội dung để tra cứu trong GitHub; các hình ảnh, sơ đồ và bố cục trình chiếu vẫn nằm trong bản PDF/DOCX gốc đã hiệu đính.

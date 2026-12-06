@@ -1,9 +1,8 @@
 # Mã nguồn PinkBook Manager
 
 ## Nguồn mã
-Mã nguồn được sao chép từ repository:
-https://github.com/daohailinh10-code/tao-web-quan-li
-Nhánh nguồn: `fix/pinkbook-local-database`.
+Mã nguồn PinkBook Manager được tích hợp trong hồ sơ nộp bài của nhóm tại `submissions/quan_ly_cua_hang_sach_173820_n33/src/`.
+Repository mã nguồn tham chiếu: https://github.com/daohailinh10-code/tao-web-quan-li
 
 ## Cấu trúc
 - `package.json`, `package-lock.json`: cấu hình và khóa phụ thuộc.
@@ -20,7 +19,7 @@ Nhánh nguồn: `fix/pinkbook-local-database`.
 - Nếu dùng PostgreSQL ngoài, thiết lập `DATABASE_URL`.
 
 ## Cài đặt và chạy
-Mở terminal tại thư mục `submissions/sach_173820_n33/src/`, sau đó chạy:
+Mở terminal tại thư mục `submissions/quan_ly_cua_hang_sach_173820_n33/src/`, sau đó chạy:
 
 ```bash
 npm ci

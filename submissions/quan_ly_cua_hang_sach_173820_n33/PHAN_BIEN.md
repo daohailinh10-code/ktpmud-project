@@ -511,13 +511,3 @@ Hai thành viên cùng tham gia thống nhất yêu cầu, tích hợp, rà soá
 
 ---
 
-## Xác nhận và checklist trước khi nộp PDF
-
-- [ ] Điền họ tên/MSSV của thành viên ở trang thông tin đầu PDF trên MS Teams; không đưa các thông tin này vào GitHub công khai.
-- [ ] Ghi đúng link PR và SHA commit cuối cùng dùng để chấm.
-- [ ] Chạy `npm ci` và `npm test` trên đúng SHA; cập nhật TEST_RESULTS bằng log thực tế.
-- [ ] Kiểm tra CI của PR và quyền truy cập các link minh chứng.
-- [ ] Đảm bảo PDF Teams và commit GitHub mô tả cùng một phiên bản.
-- [ ] Đính kèm dữ liệu khảo sát đã ẩn danh và slide/video demo theo yêu cầu.
-- [ ] Kiểm tra README có bảng “Đã làm/Chưa làm”; không để credential, .env, secret hoặc PII trong repository.
-- [ ] Đối chiếu phân công và link commit của từng thành viên; không tự nhận phần việc nếu không có bằng chứng.

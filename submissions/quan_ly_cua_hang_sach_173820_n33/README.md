@@ -13,7 +13,10 @@ PinkBook Manager là ứng dụng web hỗ trợ chủ cửa hàng và nhân vi�
 | Video demo | https://drive.google.com/file/d/1UVahj_k3X556_hbujgJtjcTJxQke5k4p/view?usp=sharing |
 | Hướng dẫn sử dụng | https://docs.google.com/document/d/1VR33jNvNNc6B-4dYQPXoVerrHPAuqvfX/edit?usp=sharing |
 | Biểu mẫu khảo sát | https://forms.gle/KiB4yzAJjXHqcG2j8 |
-| Repository và hồ sơ nộp | https://github.com/daohailinh10-code/ktpmud-project/tree/submit/quan_ly_cua_hang_sach_173820_n33/submissions/quan_ly_cua_hang_sach_173820_n33 |
+| Repository và hồ sơ nộp | https://github.com/daohailinh10-code/ktpmud-
+|Slide| https://docs.google.com/presentation/d/1tL3sHo_43JYocDN_9MVWGPsYqbE_fZVD/edit?usp=drive_link&ouid=115887530517145317194&rtpof=true&sd=true
+|Báo cáo| https://docs.google.com/document/d/1tCWIhaSdlWG4j1Oy4TJycQuo1Z0lJvh7/edit?usp=drive_link&ouid=115887530517145317194&rtpof=true&sd=true
+project/tree/submit/quan_ly_cua_hang_sach_173820_n33/submissions/quan_ly_cua_hang_sach_173820_n33 |
 
 **Thông tin đăng nhập demo:** được cung cấp riêng cho giảng viên/nhóm qua kênh nộp bài; không công khai số điện thoại hoặc mật khẩu trên repository.
 

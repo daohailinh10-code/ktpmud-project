@@ -60,7 +60,7 @@ Server đồng thời gửi header `Set-Cookie: session=...` với cookie HttpOn
 **Response lỗi – 401**
 
 ```json
-{ "error": "Thông tin đăng nhập không hợp lệ." }
+{ "error": "Mật khẩu không đúng" }
 ```
 
 ## 4. Đăng ký nhân viên

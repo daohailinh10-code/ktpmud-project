@@ -129,6 +129,7 @@ Xem [report/TEST_RESULTS.md](report/TEST_RESULTS.md) và [report/TEST_CASES.md](
 - [Dàn ý slide](slides/OUTLINE.md)
 - [Nội dung thuyết trình](slides/NOI_DUNG_THUYET_TRINH.md)
 - [AI Usage](AI_USAGE.md)
+- [Báo cáo đánh giá bảo mật và rủi ro](SECURITY_REPORT.md)
 - [Đánh giá chéo](CROSS_REVIEW.md)
 
 ## 9. Hướng phát triển Tuần 11–15

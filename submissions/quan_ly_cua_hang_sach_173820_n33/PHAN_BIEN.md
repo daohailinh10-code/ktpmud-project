@@ -4,9 +4,11 @@ Nhóm 33 xin giải trình một số nội dung liên quan đến hồ sơ nộ
 
 ## 1. Về việc không đính kèm trực tiếp báo cáo DOCX/PDF và slide trong Pull Request
 
-Đối với báo cáo và slide thuyết trình, do dung lượng các tệp vượt quá 10 MB nên nhóm không đính kèm trực tiếp vào repository. Nhóm đã thực hiện theo hướng dẫn của giảng viên tại file [HUONG_DAN_NOP_BAI.md](https://github.com/fossbk-spec/ktpmud-project/blob/main/HUONG_DAN_NOP_BAI.md): lưu trữ các tài liệu này trên Google Drive và bổ sung đường dẫn truy cập trong file [README.md](README.md) của thư mục submission.
+Đối với báo cáo và slide thuyết trình, do dung lượng các tệp vượt quá 10 MB nên nhóm không đính kèm trực tiếp vào repository. Nhóm đã thực hiện theo hướng dẫn của giảng viên tại file [HUONG_DAN_NOP_BAI.md](https://github.com/fossbk-spec/ktpmud-project/blob/main/HUONG_DAN_NOP_BAI.md): lưu trữ các tài liệu này trên Google Drive và bổ sung đường dẫn truy cập trong file [README.md của thư mục submission](https://github.com/daohailinh10-code/ktpmud-project/blob/submit/quan_ly_cua_hang_sach_173820_n33/submissions/quan_ly_cua_hang_sach_173820_n33/README.md).
 
-Cụ thể, nhóm đã cung cấp liên kết đến báo cáo và slide tại mục **Giới thiệu sản phẩm** trong README.md. Như vậy, nhóm không bỏ sót các tài liệu báo cáo và slide mà đã sử dụng hình thức lưu trữ bằng Google Drive theo yêu cầu về dung lượng, đồng thời cung cấp liên kết để giảng viên truy cập và kiểm tra.
+Cụ thể, nhóm đã cung cấp liên kết đến báo cáo và slide tại mục **Giới thiệu sản phẩm** trong README.md. Đây là minh chứng cho việc nhóm đã đưa đường dẫn tài liệu lên hồ sơ nộp bài. Như vậy, nhóm không bỏ sót các tài liệu báo cáo và slide mà đã sử dụng hình thức lưu trữ bằng Google Drive theo yêu cầu về dung lượng, đồng thời cung cấp liên kết để giảng viên truy cập và kiểm tra.
+
+**Minh chứng:** [README.md – liên kết báo cáo và slide trên Google Drive](https://github.com/daohailinh10-code/ktpmud-project/blob/submit/quan_ly_cua_hang_sach_173820_n33/submissions/quan_ly_cua_hang_sach_173820_n33/README.md).
 
 ## 2. Về nội dung file phản biện và phần trả lời 10 câu hỏi
 
